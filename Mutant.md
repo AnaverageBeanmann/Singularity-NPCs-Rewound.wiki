@@ -2,7 +2,9 @@
 *Image is a placeholder and subject to change*
 
 The Mutant is the first enemy you encounter in Singularity.
+
 Health: 150
+
 Attacks:
 - Standing Swipe (15 DMG)
 - Bite (10 DMG)
