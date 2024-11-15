@@ -41,9 +41,7 @@ Mutants can start sprinting when the valid conditions are met:
 - The Mutant is not on fire
 
 Mutants will stop sprinting after attacking, being set on fire, or if they don't have a target while sprinting.
-
 When a Mutant stops sprinting, their patience meter will be changed to a different number between 1 and 500.
-
 
 Mutants will sometimes back off from their current enemy if the following criteria are met:
 - Their "retreat time" timer has run out
@@ -52,6 +50,7 @@ Mutants will sometimes back off from their current enemy if the following criter
 - The Mutant is not already busy with another action
 - The Mutant isn't sprinting
 - The Mutant isn't on fire
+
 After backing off, the retreat timer is set to number between 10 and 45.
 
 Mutants can try to dodge enemy melee attacks if the following criteria are met:
@@ -60,6 +59,7 @@ Mutants can try to dodge enemy melee attacks if the following criteria are met:
 - The Mutant's dodge timer has run out
 - The Mutant the current enemy is doing a melee attack (does not work with players)
 - The Mutant isn't on fire
+
 When the Mutant dodges, it will have to wait between 2 to 7 seconds before it can dodge again.
 
 When a Mutant retreats, dodges, or flinches, they might start walking at their target.
