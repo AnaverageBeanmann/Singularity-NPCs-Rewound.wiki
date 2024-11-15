@@ -51,7 +51,7 @@ Mutants will sometimes back off from their current enemy if the following criter
 - The Mutant isn't sprinting
 - The Mutant isn't on fire
 
-After backing off, the retreat timer is set to number between 10 and 45.
+After backing off, the retreat timer is set to a number between 10 and 45.
 
 Mutants can try to dodge enemy melee attacks if the following criteria are met:
 - The Mutant is within 75 units
