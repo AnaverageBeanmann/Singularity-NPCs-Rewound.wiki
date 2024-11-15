@@ -32,6 +32,7 @@ A Mutant's impatience meter will increase by 1 point every time they think if th
 - The Mutant can see their current enemy
 - The Mutant's current enemy is farther than 800 units
 - The Mutant's sprint impatience is less than their patience
+
 If a Mutant has no valid enemy, their impatience will drain by 1 point when they think.
 
 Mutants can start sprinting when the valid conditions are met:
