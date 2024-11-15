@@ -13,7 +13,7 @@ Attacks:
 - Crawling Slash (10 DMG)
 
 Normally, Mutants will choose between the standing swipes or bite attacks.
-Mutants have reduced melee range during the bite attack. This reduced range feature is likely going to be removed or reworked.
+Mutants have reduced melee range during the bite attack; this reduced range feature is likely going to be removed or reworked.
 While sprinting, they will attack with a sprinting slash.
 Mutants cannot leap while sprinting.
 After doing a leap attack, Mutants will have to wait between 15 to 50 seconds before they can do another.
