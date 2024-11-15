@@ -13,31 +13,46 @@ Attacks:
 - Crawling Slash (10 DMG)
 
 Normally, Mutants will choose between the standing swipes or bite attacks.
+
 Mutants have reduced melee range during the bite attack. This reduced range feature is likely going to be removed or reworked.
+
 While sprinting, they will attack with a sprinting slash.
+
 Mutants cannot leap while sprinting.
+
 After doing a leap attack, Mutants will have to wait between 15 to 50 seconds before they can do another.
+
 The crawling slashes are the only attack Mutants can use while crippled.
 
+
 If a Mutant is on fire, they will use different movement animations, scream occasionally, and they're more likely to flinch when hit.
+
 
 Mutants can lay on the floor if you make them a guard.
 They will wake up when you get close enough or they take damage.
 
+
 Mutants can sprint, which is dependent on two values.
+
 These values are their Patience and Impatience meters.
+
 When a Mutant spawns, their patience meter is set to a number between 1 and 500.
+
 A Mutant's impatience meter will increase by 1 point every time they think if the following conditions are met:
 - The Mutant has a valid enemy
 - The Mutant can see their current enemy
 - The Mutant's current enemy is farther than 800 units
 - The Mutant's sprint impatience is less than their patience
+
 If a Mutant has no valid enemy, their impatience will drain by 1 point when they think.
+
 Mutants can start sprinting when the valid conditions are met:
 - The Mutant's sprint impatience is greater than or equal to their patience
 - The Mutant is not currently sprinting
 - The Mutant is not on fire
+
 Mutants will stop sprinting after attacking, being set on fire, or if they don't have a target while sprinting.
+
 When a Mutant stops sprinting, their patience meter will be changed to a different number between 1 and 500.
 
 
