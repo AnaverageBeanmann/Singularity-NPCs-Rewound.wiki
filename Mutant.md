@@ -57,10 +57,11 @@ Mutants can try to dodge enemy melee attacks if the following criteria are met:
 - The Mutant is within 75 units
 - The Mutant isn't busy with another activity
 - The Mutant's dodge timer has run out
-- The Mutant the current enemy is doing a melee attack (does not work with players)
+- The current enemy is doing a melee attack
 - The Mutant isn't on fire
 
 When the Mutant dodges, it will have to wait between 2 to 7 seconds before it can dodge again.
+This feature does not work with players, only npcs.
 
 When a Mutant retreats, dodges, or flinches, they might start walking at their target.
 For it to start walking, their current enemy has to be within 150 units.
