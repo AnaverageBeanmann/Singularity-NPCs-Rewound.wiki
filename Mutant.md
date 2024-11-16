@@ -66,3 +66,10 @@ This feature does not work with players, only npcs.
 When a Mutant retreats, dodges, or flinches, they might start walking at their target.
 For it to start walking, their current enemy has to be within 150 units.
 If the Mutant is walking and their target gets farther than 500 units, or they don't have a target, they will start running again.
+
+Mutants have hitgroup-based flinching, and can also be crippled by shooting their legs.
+Crippled Mutants cannot sprint, retreat, dodge, or use the burning movement animations (although they will move slower and still scream when on fire).
+Mutants can naturally spawned crippled via a pair of ConVars for it.
+Mutants that spawn crippled spawn with only half of their max health.
+The default chance is a 1/5 chance, or in other words, a 20% chance.
+This chance can be modified to your liking, or if you prefer, you could disable crippled Mutant spawning naturally entirely.
