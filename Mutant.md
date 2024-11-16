@@ -73,3 +73,5 @@ Mutants can naturally spawned crippled via a pair of ConVars for it.
 Mutants that spawn crippled spawn with only half of their max health.
 The default chance is a 1/5 chance, or in other words, a 20% chance.
 This chance can be modified to your liking, or if you prefer, you could disable crippled Mutant spawning naturally entirely.
+![20241115182847_1](https://github.com/user-attachments/assets/991a8f61-fd71-40a2-8995-4b8175636bd8)
+*A crippled Mutant*
